@@ -8,6 +8,65 @@
   </head>
   <body>
     <button>Зарегистрироваться</button>
+    <form class="registerForm">
+      <div class="formLeft">
+        <label
+          >User name<input
+            type="text"
+            name="username"
+            placeholder="User name"
+            required
+        /></label>
+        <label
+          >First name<input
+            type="text"
+            name="userfirstname"
+            placeholder="First name"
+            required
+        /></label>
+        <label
+          >Last name<input
+            type="text"
+            name="userlastname"
+            placeholder="Last name"
+            required
+        /></label>
+        <label
+          >Age<input type="number" name="userage" placeholder="Age" required
+        /></label>
+      </div>
+      <div class="formRight">
+        <label
+          >Email<input
+            type="email"
+            name="useremail"
+            placeholder="Email"
+            required
+        /></label>
+        <label
+          >Password<input
+            type="password"
+            name="userpassword"
+            placeholder="Password"
+            required
+        /></label>
+        <label
+          >Password<input
+            type="password"
+            name="userpassword"
+            placeholder="Password"
+            required
+        /></label>
+      </div>
+
+      <div class="checkboxGroup">
+        <label
+          ><input type="checkbox" name="terms" required />I agree to the terms
+          of use</label
+        >
+        <button type="reset">Cancel</button>
+      </div>
+    </form>
   </body>
   <script src="scripts/script.js"></script>
 </html>

@@ -8,6 +8,7 @@ body {
   align-items: center;
   justify-content: center;
   min-height: 100vh;
+  position: relative;
 }
 button {
   background-color: blue;
@@ -18,4 +19,58 @@ button {
   border: none;
   border-radius: 10px;
   cursor: pointer;
+}
+.registerForm {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 30px;
+  border-radius: 12px;
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 600px;
+  width: 100%;
+  max-height: 400px;
+  height: 100%;
+  background-color: aquamarine;
+}
+
+.formLeft,
+.formRight {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.checkboxGroup {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+}
+input:not([type="checkbox"]) {
+  max-width: 280px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  padding-left: 5px;
+}
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.checkboxGroup label {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+.checkboxGroup button {
+  height: 40px;
+  width: 140px;
+  background-color: red;
+}
+input[type="checkbox"] {
+  accent-color: red;
 }
